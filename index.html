@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Τα πρώτα μου βήματα στη σερβική γλώσσα</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="cover" class="cover-screen">
+      <img src="assets/cover.webp" alt="Τα πρώτα μου βήματα στη σερβική γλώσσα" class="cover-img" />
+      <button id="startBtn" class="start-btn">Ξεκίνα</button>
+    </section>
+
+    <section id="mainView" class="hidden app-screen">
+      <header class="topbar">
+        <button id="homeBtn" class="ghost top-btn">Εξώφυλλο</button>
+        <div class="top-texts">
+          <h1>Τα πρώτα μου βήματα στη σερβική γλώσσα</h1>
+          <p>Διάλεξε κεφάλαιο, μελέτησε τις διαφάνειες και κάνε το quiz.</p>
+        </div>
+      </header>
+
+      <div class="layout">
+        <aside class="sidebar">
+          <h2>Κεφάλαια</h2>
+          <div id="chapterList" class="chapter-list"></div>
+        </aside>
+
+        <section class="content">
+          <div id="chapterHeader" class="chapter-header"></div>
+          <div id="slidesContainer" class="slides-container"></div>
+          <div class="nav-row">
+            <button id="prevChapter" class="nav-btn">← Προηγούμενο</button>
+            <button id="quizToggle" class="primary">Quiz</button>
+            <button id="nextChapter" class="nav-btn">Επόμενο →</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="quizBox" class="quiz-overlay hidden" aria-hidden="true">
+      <div class="quiz-panel">
+        <div class="quiz-head">
+          <div>
+            <h2>Quiz κεφαλαίου</h2>
+            <p id="scoreNote">Απάντησε στις 10 ερωτήσεις και πάτησε Υποβολή.</p>
+          </div>
+          <button id="closeQuiz" class="ghost">Κλείσιμο</button>
+        </div>
+        <form id="quizForm" class="quiz-scroll"></form>
+        <div class="quiz-actions">
+          <button id="submitQuiz" class="primary" type="button">Υποβολή</button>
+          <button id="resetQuiz" class="ghost" type="button">Ξανά</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
